@@ -1,0 +1,233 @@
+
+:root{
+        /* ASH 1 */
+    --ash1-darka: hsl(204, 21%, 15%);
+    --ash1-darkb: hsl(204, 18%, 27%);
+    --ash1-gray: hsl(204, 16%, 45%);
+    --ash1-lgray: hsl(204, 26%, 60%);
+
+    --main-white--: hsl(258, 44%, 93%);
+    --white-blple--: hsl(221, 32%, 77%);
+
+    /* DARK MODE PALLETE */
+    --metal-dark1: hsl(0, 2%, 14%);
+    --metal-dark2: hsl(0, 1%, 25%);
+    --metal-dark3: hsl(0, 0%, 13%);
+    --metal-dark4: hsl(240, 2%, 53%);
+    --metal-dark5: hsl(0, 0%, 7%);
+
+    /* GRAYS */
+    --gray_1--: hsl(0, 0%, 50%);
+    --color-jk-dark: hsl(204, 19%, 15%);
+    --color-jk-dgray: hsl(210, 100%, 99%);
+
+    /* DARK */
+    --dark-variant: hsl(220, 7%, 19%);
+    --dark-variantb: hsl(0, 0%, 21%);
+    --color-dark-blue: hsl(210, 29%, 15%);
+
+    /* SIGNS */
+    --color-danger-a: hsl(355, 100%, 70%);
+    --color-danger-b: hsl(355, 70%, 80%);
+    --color-danger-c:hsl(353, 40%, 90%);
+    --color-warning: hsl(35, 80%, 70%);
+    --color-success-a: hsl(125, 85%, 60%);
+    --color-success-b: hsl(160,60%, 70%);
+    --color-success-c:hsl(150, 80%, 80%);
+ 
+
+    /* SHADOWS */
+    --shad-alpha: rgba(53,53,53,0.5);
+    --shad-alpha-b: rgba(53,53,53,0.4);
+    --shad-alpha-c: rgba(53,53,53,0.3);
+    --shad-alpha-d: rgba(53,53,53,0.2);
+    --shad-alpha-e: rgba(53,53,53,0.1);
+    
+    --shad-dark: rgb(0,0,0);
+
+    --shad-dark-b: rgba(0,0,0,0.7);
+    --shad-dark-c: rgba(0,0,0,0.6);
+    --shad-dark-d: rgba(0,0,0,0.5);
+    --shad-dark-e: rgba(0,0,0,0.4);
+    --shad-dark-f: rgba(0,0,0,0.3);
+    --shad-dark-g: rgba(0,0,0,0.2);
+    --shad-dark-h: rgba(0,0,0,0.1);
+
+    /* 1.618  */
+    --fns-default-down-0-6:0.618rem;
+    --fns-down-1:0.8rem;
+    --fns-default-1:1rem;
+    --fns-up2:1.3rem;
+    --fns-default-up1-6:1.618rem;
+    --fns-up4:2.1rem;
+    --fns-default-up2-6:2.617rem;
+    --fns-default-up4-2:4.23rem;
+    --fns-default-up-6-8:6.84rem;
+
+}
+
+
+@font-face {
+    font-family: "Parkisans";
+    src: url('Fonts/Parkinsans-Regular.ttf');
+}
+
+*{
+ padding: 0rem;
+ margin: 0rem;
+ font-family: 'Parkisans';
+ color: var(--metal-dark2);
+}
+
+
+
+body{
+    overflow-x: hidden;   
+    overflow-y: hidden; 
+}
+
+a{
+    text-decoration: none;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1.5fr 8.5fr;
+    grid-template-rows: 1fr 2fr 7fr;
+    gap: 1rem;
+    height: 100vh;
+    width: 100vw;
+}
+
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        box-shadow: 5px 5px 5px 1px var(--shad-alpha-e);        
+    }   
+        .container.sidebar{
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: start;
+            grid-area: 1/1/4/ 1 ;
+        }   
+            .sidebar ul{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+            }
+                .sidebar ul:first-child{
+                    height: 10%;
+                }
+                .sidebar ul:last-child{
+                    align-items: start;
+                    justify-content: start;
+                    flex-direction: column;
+                    height: 90%;
+                    width: 80%; 
+                    
+                }
+                    .sidebar ul:last-child a{
+                        border-radius: 5px;
+                        margin-top: 1rem;
+                    }
+
+                        .sidebar ul .temperature-nav{
+                            width: 100%;
+                            margin-top: 5rem;
+                            padding: 0.2rem 0.2rem;
+                            color: var(--main-white--);
+                            background-color: var(--ash1-gray);
+                        }
+                    
+                
+                
+
+        .container.header{
+            grid-area: 1 / 2 /1 /4;
+        }
+        .container.number_div{
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            gap: 1rem;
+            grid-area: 2 / 2/ 2/ 2;
+            box-shadow: none;        
+        }
+            .number_div .nd{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                height: 100%;
+                width: 100%;
+                border-radius: 8px;
+                box-shadow: 5px 5px 5px 1px var(--shad-alpha-e);
+            }
+                    .nd ol{
+                        
+                        width: 100%;
+                    }
+                    .nd ol *{
+                        margin: 0rem 1rem;
+                    }
+                    .label_ol{
+                        display: flex;
+                        align-items:end;
+                        justify-content: start;
+                        height:30% ;
+                    }
+                        .label_ol label{
+                            color: var(--metal-dark2);
+                            font-weight: bold;
+                        }
+                        
+                    .data_ol{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        height: 90%;  
+                    }
+                        .data_ol p{
+                            color: var(--metal-dark2);
+                        }
+
+                    
+                    .nd.uppercase .data_ol{
+                        line-height: 0.6rem;
+                    }
+              
+                    
+                    /* WORDS  */
+                  
+
+
+        /* MAIN WORKSPACE */
+        .container.workspace{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            grid-area: 3 / 2/3/2;
+        }
+            .workspace .wp_part{
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 95%;             
+            }
+                .wp_part.header{
+                    height: 15%;
+                }   
+                .wp_part.main_content{                  
+                    display: flex;
+                    align-items: center;
+                    justify-content:sta;
+                    flex-direction: column;
+                    height: 85%;
+                    margin: 0rem 0rem 1rem 0rem;
+                }   
+                  

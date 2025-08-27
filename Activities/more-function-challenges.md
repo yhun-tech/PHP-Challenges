@@ -50,6 +50,9 @@ echo $degToConvert . '&degF = ' . $fahrenheitToCelsius($degToConvert) . '&degC';
 
 </details>
 
+
+
+
 ## Challenge 2: Print Names In Uppercase
 
 Create a function called `printNamesToUpperCase` that takes an array of names as an argument. The function should loop through the array and print each name to the screen in uppercase letters.
@@ -103,6 +106,7 @@ echo $longestWord; // should print 'jumped'
 function findLongestWord($sentence) {
   // Split the sentence into an array of words
   $words = explode(' ', $sentence);
+
   // Initialize the longest word variable
   $longestWord = '';
 
@@ -117,6 +121,7 @@ function findLongestWord($sentence) {
   }
 
   return $longestWord;
+  
 }
 ```
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Average Salary</title>
     <link rel="stylesheet" href="challenge.css">
 </head>
 <body>
@@ -68,8 +68,8 @@
             <ul class="logo_div"></ul>
             <ul class="button_div">
 
-                <a class="sb_links salary-nav">Salary</a>
-                <a class="sb_links temperature-nav">Temperature</a>
+                <a href="average-salary-challenge-solved.php" class="sb_links salary-nav">Salary</a>
+                <a href="more-function-solved.php" class="sb_links temperature-nav">Temperature</a>
 
             </ul>
 
